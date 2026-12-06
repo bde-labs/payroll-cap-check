@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payroll-cap-check"
+version = "0.1.0"
+description = "Check payroll tax caps and quarterly totals in local JSON files."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["payroll", "tax", "validation", "accounting"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+payroll-cap-check = "payroll_cap_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/payroll-cap-check"
+Repository = "https://github.com/bde-labs/payroll-cap-check"
+Issues = "https://github.com/bde-labs/payroll-cap-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["payroll_cap_check*"]
+
+[tool.setuptools.package-data]
+payroll_cap_check = ["rates.json"]
